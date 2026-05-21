@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bapak Moba - Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      font-family: 'Poppins', sans-serif;
+      background: #0f172a;
+    }
+
+    .glow{
+      box-shadow: 0 0 40px rgba(139,92,246,0.4);
+    }
+
+    .gradient-text{
+      background: linear-gradient(to right, #a855f7, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold gradient-text">
+        Bapak Moba
+      </h1>
+
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="#home" class="hover:text-purple-400 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-purple-400 transition">About</a></li>
+        <li><a href="#content" class="hover:text-purple-400 transition">Content</a></li>
+        <li><a href="#contact" class="hover:text-purple-400 transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Text -->
+      <div>
+        <p class="uppercase tracking-[4px] text-purple-400 mb-4">
+          Gaming Content Creator
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+          Halo, Saya <br>
+          <span class="gradient-text">Bapak Moba</span>
+        </h1>
+
+        <p class="text-gray-300 text-lg leading-relaxed mb-8">
+          Saya adalah content creator gaming yang fokus membuat
+          konten Mobile Legends, highlight gameplay, tips hero,
+          montage cinematic, dan konten hiburan seputar dunia game.
+        </p>
+
+        <div class="flex gap-4 flex-wrap">
+          <a href="#content"
+            class="px-7 py-3 bg-purple-600 hover:bg-purple-500 rounded-2xl font-semibold transition glow">
+            Lihat Konten
+          </a>
+
+          <a href="#contact"
+            class="px-7 py-3 border border-white/20 hover:bg-white/10 rounded-2xl font-semibold transition">
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative">
+        <div class="absolute inset-0 bg-purple-500/20 blur-3xl rounded-full"></div>
+
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop"
+          alt="Gaming"
+          class="relative rounded-3xl border border-white/10 glow"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">
+          Tentang Saya
+        </h2>
+
+        <p class="text-gray-400 max-w-2xl mx-auto">
+          Seorang kreator konten gaming yang aktif membuat video
+          hiburan, gameplay seru, tutorial hero, dan konten esports.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-slate-900 border border-white/10 rounded-3xl p-8">
+          <h3 class="text-3xl font-bold text-purple-400 mb-3">
+            100+
+          </h3>
+
+          <p class="text-gray-300">
+            Video Gaming
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-white/10 rounded-3xl p-8">
+          <h3 class="text-3xl font-bold text-blue-400 mb-3">
+            1M+
+          </h3>
+
+          <p class="text-gray-300">
+            Total Views
+          </p>
+        </div>
+
+        <div class="bg-slate-900 border border-white/10 rounded-3xl p-8">
+          <h3 class="text-3xl font-bold text-pink-400 mb-3">
+            Daily
+          </h3>
+
+          <p class="text-gray-300">
+            Upload Content
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section id="content" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">
+          Konten Saya
+        </h2>
+
+        <p class="text-gray-400">
+          Beberapa jenis konten yang saya buat.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card -->
+        <div class="bg-slate-900 rounded-3xl overflow-hidden border border-white/10 hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop"
+            class="h-56 w-full object-cover"
+            alt=""
+          >
+
+          <div class="p-6">
+            <span class="text-sm text-purple-400 uppercase tracking-[3px]">
+              Gameplay
+            </span>
+
+            <h3 class="text-2xl font-bold mt-3 mb-3">
+              Mobile Legends Highlight
+            </h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Konten savage, gameplay epic, dan montage cinematic.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-slate-900 rounded-3xl overflow-hidden border border-white/10 hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=1200&auto=format&fit=crop"
+            class="h-56 w-full object-cover"
+            alt=""
+          >
+
+          <div class="p-6">
+            <span class="text-sm text-blue-400 uppercase tracking-[3px]">
+              Tutorial
+            </span>
+
+            <h3 class="text-2xl font-bold mt-3 mb-3">
+              Tips Hero & Build
+            </h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Berisi guide hero, emblem, item build, dan strategi ranked.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-slate-900 rounded-3xl overflow-hidden border border-white/10 hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?q=80&w=1200&auto=format&fit=crop"
+            class="h-56 w-full object-cover"
+            alt=""
+          >
+
+          <div class="p-6">
+            <span class="text-sm text-pink-400 uppercase tracking-[3px]">
+              Esports
+            </span>
+
+            <h3 class="text-2xl font-bold mt-3 mb-3">
+              Update Turnamen
+            </h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Konten seputar MPL, roster tim, dan berita dunia esports.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 bg-slate-950">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+
+      <h2 class="text-5xl font-extrabold mb-6">
+        Mari Berkolaborasi
+      </h2>
+
+      <p class="text-gray-400 text-lg leading-relaxed mb-10">
+        Terbuka untuk kerja sama konten gaming,
+        endorsement, dan project esports lainnya.
+      </p>
+
+      <div class="flex justify-center gap-4 flex-wrap">
+
+        <a href="#"
+          class="px-8 py-4 bg-purple-600 hover:bg-purple-500 rounded-2xl font-semibold transition glow">
+          YouTube
+        </a>
+
+        <a href="#"
+          class="px-8 py-4 border border-white/20 hover:bg-white/10 rounded-2xl font-semibold transition">
+          TikTok
+        </a>
+
+        <a href="#"
+          class="px-8 py-4 border border-white/20 hover:bg-white/10 rounded-2xl font-semibold transition">
+          Instagram
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-6 text-center text-gray-500">
+    © 2026 Bapak Moba — Gaming Content Creator
+  </footer>
+
+</body>
+</html>
